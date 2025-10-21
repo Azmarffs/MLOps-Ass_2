@@ -55,6 +55,10 @@ services:
       JWT_SECRET: your-super-secret-jwt-key-change-this-in-production
       JWT_EXPIRES_IN: 24h
       FRONTEND_URL: http://localhost:3000
+      SMTP_HOST: smtp.ethereal.email
+      SMTP_PORT: 587
+      SMTP_USER: azmarkashif6077@gmail.com
+      SMTP_PASS: xzwi hcyt gdoq rrue
     ports:
       - "5000:5000"
     depends_on:
